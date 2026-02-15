@@ -23,8 +23,10 @@ class CustomTextField extends StatelessWidget {
         keyboardType: textInputType,
         decoration: InputDecoration(
           labelText: label,
-          prefixIcon: Icon(icon),
-          prefixIconColor: Theme.of(context).colorScheme.primary,
+          prefixIcon: Icon(
+                      icon,
+                      color: const Color.fromARGB(255, 156, 11, 0),
+                      ),
           border: OutlineInputBorder(
             borderRadius: BorderRadius.circular(10,),
           ),

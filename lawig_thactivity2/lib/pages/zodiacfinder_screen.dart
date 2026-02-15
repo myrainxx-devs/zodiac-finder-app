@@ -21,7 +21,7 @@ class _ZodiacFinderPageState extends State<ZodiacFinderPage> {
         _age.dispose();
         super.dispose();
     }
-    
+
     final List<String> _months = [
         "January", "February", "March", "April", "May", "June",
         "July", "August", "September", "October", "November", "December"
@@ -132,7 +132,7 @@ class _ZodiacFinderPageState extends State<ZodiacFinderPage> {
                     "Zodiac: $zodiac",
                     style: const TextStyle(
                         fontSize: 18,
-                        color: Colors.purple,
+                        color:  Color.fromARGB(255, 156, 11, 0),
                         fontWeight: FontWeight.bold,
                     ),
                     ),
@@ -177,7 +177,7 @@ class _ZodiacFinderPageState extends State<ZodiacFinderPage> {
                         fontWeight: FontWeight.bold,
                     ),),
                 ),
-                backgroundColor: const Color.fromARGB(255, 0, 42, 114),
+                backgroundColor: const Color.fromARGB(255, 155, 0, 52),
                 foregroundColor: Colors.white,
             ),
             body: Center(
@@ -244,7 +244,8 @@ class _ZodiacFinderPageState extends State<ZodiacFinderPage> {
                                 controller: _name, 
                                 textInputType: TextInputType.text, 
                                 label: 'Full Name', 
-                                icon: Icons.person),
+                                icon: Icons.person,
+                                ),
 
                             CustomTextField(
                                 controller: _age, 
@@ -257,7 +258,10 @@ class _ZodiacFinderPageState extends State<ZodiacFinderPage> {
                                     child: DropdownButtonFormField<String>(
                                         decoration: InputDecoration(
                                             labelText: "Birth Month",
-                                            prefixIcon: Icon(Icons.calendar_month),
+                                            prefixIcon: Icon(
+                                                Icons.calendar_month,
+                                                color: const Color.fromARGB(255, 156, 11, 0),
+                                            ),
                                             prefixIconColor: Theme.of(context).colorScheme.primary,
                                             border: OutlineInputBorder(
                                                 borderRadius: BorderRadius.circular(10,), 
@@ -278,14 +282,13 @@ class _ZodiacFinderPageState extends State<ZodiacFinderPage> {
                                 ),
                                 ),
                                 SizedBox(height: 20,),
-
                                     Row(
                                     children: [
                                         Expanded(
                                         child: MyButton(
                                             text: 'Find Zodiac', 
                                             onPressed: _showZodiacDialog, 
-                                            color: const Color.fromARGB(255, 253, 152, 0)),
+                                            color: const Color.fromARGB(255, 131, 0, 39)),
                                         ),
                                     ],
                                 ),
@@ -297,7 +300,7 @@ class _ZodiacFinderPageState extends State<ZodiacFinderPage> {
                                             child: MyButton(
                                                 text: 'Clear', 
                                                 onPressed: _clearData, 
-                                                color: const Color.fromARGB(255, 0, 110, 255)),
+                                                color: const Color.fromARGB(255, 163, 161, 161)),
                                             ),
                                         ],
                                     ),
